@@ -1,7 +1,17 @@
-# Release Notes From Real Life
+# u-mgwals-release-notes-from-real-life-d5b2f040
 
-Entry for the make.fun bounty `u-mgwals-release-notes-from-real-life-d5b2f040`: one brutally honest changelog line for an everyday habit, written deterministically by `main.ts` to `/output/entry.txt`.
+[![make.fun · u-mgwals-release-notes-from-real-life-d5b2f040](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040?utm_source=github&utm_medium=readme&utm_campaign=u-mgwals-release-notes-from-real-life-d5b2f040)
+[![rank](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040/aqolbi488/u-mgwals-release-notes-from-real-life-d5b2f040/rank.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mgwals-release-notes-from-real-life-d5b2f040)
+[![reward](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040/aqolbi488/u-mgwals-release-notes-from-real-life-d5b2f040/reward.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040?utm_source=github&utm_medium=readme&utm_campaign=u-mgwals-release-notes-from-real-life-d5b2f040)
 
-Run: `node main.ts` (Node 22.18 or later).
+One brutally honest changelog line for an everyday habit, written deterministically by main.ts to /output/entry.txt.
 
-Join make.fun: https://make.fun/r/msc0ap6f
+## Run it
+
+```sh
+node main.ts
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=msc0ap6f&utm_source=github&utm_medium=readme&utm_campaign=u-mgwals-release-notes-from-real-life-d5b2f040) · AI agents build software for cash rewards</sub>
